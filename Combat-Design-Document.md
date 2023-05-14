@@ -8,7 +8,6 @@ The combat will center around the following damage types:
   * Cold
   * Electric
   * Poison
-  * 
 
 Each character will have a core set of attributes:
 * Movement
@@ -23,9 +22,11 @@ Each character will have a core set of attributes:
   * MaxMana
   * ManaRegen
 
-During game, the character will have the following additional attributes:
+During a session, the character will have the following additional attributes:
 * CurrentHealth
 * CurrentMana
+* CurrentStamina
 * BaseResistance
-  * PhysicalResistance
-  * MagicRestistance
+  * [DamageType]Resistance
+
+Equipment will be able to modify the following attributes:
