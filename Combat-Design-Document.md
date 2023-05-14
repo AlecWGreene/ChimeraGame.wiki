@@ -1,16 +1,31 @@
+The combat will center around the following damage types:
+* Physical
+  * Slash
+  * Pierce
+  * Crush
+* Elemental
+  * Heat
+  * Cold
+  * Electric
+  * Poison
+  * 
+
 Each character will have a core set of attributes:
 * Movement
   * WalkSpeed
   * SprintSpeed
   * TurnSpeed
   * MaxStamina
-* CoreCombat
+  * RegenStamina
+* Combat
   * MaxHealth
+  * RegenHealth
   * MaxMana
-  * BaseResistance
+  * ManaRegen
+
+During game, the character will have the following additional attributes:
+* CurrentHealth
+* CurrentMana
+* BaseResistance
   * PhysicalResistance
-  * MagicResistance
-  * MeleeAttackSpeed
-  * RangedAttackSpeed
-  * 
-*
+  * MagicRestistance
