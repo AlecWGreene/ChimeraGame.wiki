@@ -3,4 +3,14 @@ Each character will have a core set of attributes:
   * WalkSpeed
   * SprintSpeed
   * TurnSpeed
-* 
+  * MaxStamina
+* CoreCombat
+  * MaxHealth
+  * MaxMana
+  * BaseResistance
+  * PhysicalResistance
+  * MagicResistance
+  * MeleeAttackSpeed
+  * RangedAttackSpeed
+  * 
+*
