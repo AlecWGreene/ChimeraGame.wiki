@@ -28,5 +28,7 @@ During a session, the character will have the following additional attributes:
 * CurrentStamina
 * BaseResistance
   * [DamageType]Resistance
+* Bonus[DamageType]Damage
+* Multiplier[DamageType]Damage
 
-Equipment will be able to modify the following attributes:
+When a weapon deals damage, it will have a base damage for every atomic damage type, and then 
