@@ -31,4 +31,23 @@ During a session, the character will have the following additional attributes:
 * Bonus[DamageType]Damage
 * Multiplier[DamageType]Damage
 
-When a weapon deals damage, it will have a base damage for every atomic damage type, and then 
+The purpose of the project is to explore different design styles through a modular sandbox. The main styles will be:
+* Soulsbourne
+  * Slower paced
+  * Rolling/evading
+  * Stamina management
+  * Focus on tight windows of opportunity
+  * Grounded
+  * 1-on-1 combat, boss fights
+* Spectacle fighter
+  * Fast paced
+  * Combo/skill counter
+  * Large combos with juggling
+  * Over the top
+  * Small groups of enemies
+* Brawler
+  * Fast paced
+  * Chaotic
+  * Short combos
+  * Lots of AOE and mobility
+  * Large groups of enemies
