@@ -11,5 +11,8 @@ Some of the targeted UE plugins include but are not limited to:
 * HTN Planner
 * EQS
 
-A preliminary list of core modules/plugins are:
+A preliminary list of core modules/plugins to create are:
 * ChimeraGAS
+* Character
+* Combat
+* Weapons
