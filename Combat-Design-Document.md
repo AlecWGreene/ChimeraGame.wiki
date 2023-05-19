@@ -51,3 +51,5 @@ The purpose of the project is to explore different design styles through a modul
   * Short combos
   * Lots of AOE and mobility
   * Large groups of enemies
+
+All game modes will be done from a 3P character at first, with 1P coming later depending on momentum.
