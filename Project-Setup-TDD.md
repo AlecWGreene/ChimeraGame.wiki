@@ -1,0 +1,1 @@
+This document will outline the basic setup and structure of the project during pre-production and possibly beyond.
