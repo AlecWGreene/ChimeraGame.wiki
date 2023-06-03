@@ -51,7 +51,33 @@ It may be useful to create some custom meta specifiers which indicate which attr
 
 # GameplayEffects
 
+## GE assets
+
+The biggest question with gameplay effects is whether to use generic effects with lots of set-by-callers, or to use a new GE class for each specific use case. A hybrid solution might be an interesting approach here.
+
+A base set of generic GameplayEffects like damage, damage over time, etc can be used to cover most use cases. However, each feature will be required to do this, and will not be a part of the ChimeraGAS plugin. Instead of direct referencing class, soft references in class properties should be used to allow easy substitution of custom GameplayEffects. 
+
+For more complicated, mutable GameplayEFfects, the GameplayEffectContext will be the hero. Context tags, source/target tags, etc will be used to switch on certain pipelines, inform ModifierMagnitudeCalculations and GameplayEffectExecutionCalculations, etc.
+
+GameplayEffects should be named `GE_[Feature]_[Name]`.
+
+## Additional assets
+
+Similar to GameplayEffects, a generic set of CustomApplicationRequirements and ModifierMagnitudeCalculations should prevent the proliferation of a billion different assets doing the same thing. Then specific assets can be created as needed.
+
+Plugin CustomApplicationRequirements:
+* 
+
+Plugin ModifierMagnitdueCalculations:
+* 
+
+Any feature specific classes will go in their respective game feature.
+
 # GameplayAbilities
+
+##
+
+## Ability Tasks
 
 # Component
 
