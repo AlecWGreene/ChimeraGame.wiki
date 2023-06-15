@@ -28,3 +28,7 @@ Lyra Stack:
 # GameplayAbilities
 
 They added GameFeatureActions for adding abilities/effects/etc.
+
+## Input
+
+Each `ULyraGameplayAbility` has a `ELyraAbilityActivationPolicy` (OnInputTriggered, WhileInputActive, OnSpawn). All abilities matching any pressed (or released) input tags will be sorted into InputPressed, InputHeld, and InputReleased arrays. Abilities are removed from InputHeld when the input is released. During `ALyraPlayerController::PostProcessInput`, the ASC will have `ProcessAbilityInput` called. The ASC will then attempt to activate any abilites which want to be activated by InputPressed or InputHeld. After that, any released inputs will trigger `AbilitySpecInputReleased` to be called on any appropriate specs, and then the InputPressed/InputReleased arrays will be cleared.
