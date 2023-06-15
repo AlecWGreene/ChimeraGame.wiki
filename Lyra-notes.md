@@ -1,5 +1,7 @@
 Notes on tips and tricks demonstrated by Lyra.
 
+# Animation
+
 # Input
 
 Custom input component inheriting from UEnhancedInputComponent.
