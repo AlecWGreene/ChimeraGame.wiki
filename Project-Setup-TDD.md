@@ -16,3 +16,21 @@ A preliminary list of core modules/plugins to create are:
 * Character
 * Combat
 * Weapons
+
+
+***
+
+Plugins:
+* ChimeraGAS
+* ChimeraInput
+* ChimeraAnimation
+* ChimeraInventory
+
+Modules:
+* ChimeraGame
+* ChimeraPlayer
+* Vitality
+*  
+
+GameFeatures:
+*
