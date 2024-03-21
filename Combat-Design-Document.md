@@ -53,3 +53,16 @@ The purpose of the project is to explore different design styles through a modul
   * Large groups of enemies
 
 All game modes will be done from a 3P character at first, with 1P coming later depending on momentum.
+
+# Collision
+
+A central problem to any melee action game is collision detection. There are many different ways of doing this, the primary approach I want to take for this project is a collider based approach. This will mean attaching colliders at editor time, and then enabling/disabling them at runtime through animation notifies.
+
+There's three notable categories of collision detection that needs to happen:
+- Skeletal colliders
+    - Mostly used by melee animations
+- Sweeps
+    - Used for AOE abilities, raycasts, anything which won't have a actor or mesh representation in the world.
+- Projectiles
+    - Range attacks, breath attacks, etc
+
